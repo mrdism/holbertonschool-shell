@@ -1,5 +1,3 @@
-cat << 'EOF' > README.md
-# holbertonschool-shell
-
-Shell basics scripts.
-EOF
+git add README.md
+git commit -m "Add README.md"
+git push
