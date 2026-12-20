@@ -1,3 +1,11 @@
-git add README.md
-git commit -m "Add README.md"
-git push
+cat << 'EOF' > README.md
+# holbertonschool-shell
+
+Shell basics scripts and exercises.
+EOF
+
+cat << 'EOF' > basics/README.md
+# Shell basics
+
+Scripts for `0-current_working_directory` and related tasks.
+EOF
